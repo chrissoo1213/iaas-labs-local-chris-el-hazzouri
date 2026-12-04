@@ -1,0 +1,20 @@
+# Credentials and private keys
+.env
+.env.*
+*.pem
+*.key
+id_*
+!id_*.pub
+*password*
+
+# VirtualBox machine and disk files
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+*.ova
+*.iso
+
+# Local test output / editor noise
+.DS_Store
+*.swp

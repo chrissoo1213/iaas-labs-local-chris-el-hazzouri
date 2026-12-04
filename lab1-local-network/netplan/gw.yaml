@@ -1,0 +1,12 @@
+# gw: NIC1 NAT, NIC2 host-only, NIC3 lab-dmz, NIC4 lab-back
+network:
+  version: 2
+  ethernets:
+    enp0s3:
+      dhcp4: true
+    enp0s8:
+      addresses: [192.168.56.10/24]
+    enp0s9:
+      addresses: [10.10.1.1/24]
+    enp0s10:
+      addresses: [10.10.2.1/24]

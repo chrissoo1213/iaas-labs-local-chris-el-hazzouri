@@ -1,0 +1,9 @@
+verify_output.txt
+*.log
+.env
+*.pem
+*.key
+id_*
+*.vdi
+*.vbox
+*.vbox-prev

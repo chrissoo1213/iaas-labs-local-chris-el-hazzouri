@@ -1,0 +1,17 @@
+# Review IdentityFile, then append to ~/.ssh/config on the HOST.
+Host lab-gw
+    HostName 192.168.56.10
+    User ubuntu
+    IdentityFile ~/.ssh/id_ed25519
+
+Host lab-web
+    HostName 10.10.1.10
+    User ubuntu
+    IdentityFile ~/.ssh/id_ed25519
+    ProxyJump lab-gw
+
+Host lab-db
+    HostName 10.10.2.10
+    User ubuntu
+    IdentityFile ~/.ssh/id_ed25519
+    ProxyJump lab-gw
